@@ -369,3 +369,8 @@ kubeadm join 192.168.29.159:6443 --token 3u254t.sobdh69fb2ipj4kw --discovery-tok
 #kubectl get nodes
 
 <img width="452" alt="image" src="https://user-images.githubusercontent.com/96595431/200928721-97ace0ac-ea80-4c6a-bea2-34d6c6e9665a.png">
+
+Here is the pdf/docx of the same : 
+
+[K8 cluster setup by kshitij.pdf](https://github.com/codesclutter/kubernetes/files/9974749/K8.cluster.setup.by.kshitij.pdf)
+[K8 cluster setup using KUBEADM tool.docx](https://github.com/codesclutter/kubernetes/files/9974750/K8.cluster.setup.using.KUBEADM.tool.docx)
