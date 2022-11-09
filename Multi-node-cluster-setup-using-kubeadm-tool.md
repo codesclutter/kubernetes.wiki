@@ -373,4 +373,5 @@ kubeadm join 192.168.29.159:6443 --token 3u254t.sobdh69fb2ipj4kw --discovery-tok
 Here is the pdf/docx of the same : 
 
 [K8 cluster setup by kshitij.pdf](https://github.com/codesclutter/kubernetes/files/9974749/K8.cluster.setup.by.kshitij.pdf)
+
 [K8 cluster setup using KUBEADM tool.docx](https://github.com/codesclutter/kubernetes/files/9974750/K8.cluster.setup.using.KUBEADM.tool.docx)
