@@ -375,3 +375,5 @@ Here is the pdf/docx of the same :
 [K8 cluster setup by kshitij.pdf](https://github.com/codesclutter/kubernetes/files/9974749/K8.cluster.setup.by.kshitij.pdf)
 
 [K8 cluster setup using KUBEADM tool.docx](https://github.com/codesclutter/kubernetes/files/9974750/K8.cluster.setup.using.KUBEADM.tool.docx)
+
+Interesting link : https://phoenixnap.com/kb/how-to-install-kubernetes-on-centos
