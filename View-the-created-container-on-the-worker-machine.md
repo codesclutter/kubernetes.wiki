@@ -16,4 +16,10 @@ Here is the command (found after a lot of effort) :
 
 <img width="841" alt="Screenshot 2022-11-16 at 6 11 14 PM" src="https://user-images.githubusercontent.com/96595431/202183279-ae9cb6e4-9b7d-4bbb-a6bb-68acc8ba543c.png">
 
+
+In case you want in-depth analysis for the same, refer this official GitHub issue for K8 : 
+
+https://github.com/containerd/containerd/issues/1815
+
+
 Kudos!! Happy Learning.
