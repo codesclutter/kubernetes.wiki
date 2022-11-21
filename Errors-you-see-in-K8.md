@@ -22,3 +22,21 @@ Solution:
 <img width="1029" alt="Screenshot 2022-11-21 at 12 17 39 PM" src="https://user-images.githubusercontent.com/96595431/202983377-33db6643-4799-413c-9364-1ce2e68c5edb.png">
 
 
+2.  Error due to system time/date 
+
+Error : certificate error or delay in pods deployment, etc
+Solution : Re-sync the date and time of all nodes using NTP server 
+
+Follow the below commands : 
+
+```
+#yum install chrony
+#timedatectl set-ntp status
+#timedatectl set-ntp yes
+#timedatectl  status
+#systemctl restart chronyd
+#date
+#hwclock --systohc (Set the system hardware clock)
+#date
+```
+
