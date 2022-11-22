@@ -209,7 +209,7 @@ gpgkey=https://packages.cloud.google.com/yum/doc/yum-key.gpg https://packages.cl
 EOF
 ```
 
-or 
+or use below (mentioned in the kubernetes.io)
 
 ```
 cat <<EOF | sudo tee /etc/yum.repos.d/kubernetes.repo
