@@ -196,7 +196,9 @@ Permanently turn the swap OFF :
 
 (i)	Setup the repo : (only for repo, this is the source : https://phoenixnap.com/kb/how-to-install-kubernetes-on-centos as the one mentioned in the Kubernetes.io is not working)
 
+```
 cat <<EOF > /etc/yum.repos.d/kubernetes.repo
+
 [kubernetes]
 name=Kubernetes
 baseurl=https://packages.cloud.google.com/yum/repos/kubernetes-el7-x86_64
@@ -205,6 +207,22 @@ gpgcheck=1
 repo_gpgcheck=1
 gpgkey=https://packages.cloud.google.com/yum/doc/yum-key.gpg https://packages.cloud.google.com/yum/doc/rpm-package-key.gpg
 EOF
+```
+
+or 
+
+```
+cat <<EOF | sudo tee /etc/yum.repos.d/kubernetes.repo
+
+[kubernetes]
+name=Kubernetes
+baseurl=https://packages.cloud.google.com/yum/repos/kubernetes-el7-\$basearch
+enabled=1
+gpgcheck=1
+gpgkey=https://packages.cloud.google.com/yum/doc/rpm-package-key.gpg
+exclude=kubelet kubeadm kubectl
+EOF
+```
 
 (ii)	Turn off the SE linux : 
 
