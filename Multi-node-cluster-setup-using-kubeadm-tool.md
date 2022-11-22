@@ -42,7 +42,9 @@ Make sure that you are “root”
  
 <img width="340" alt="image" src="https://user-images.githubusercontent.com/96595431/200928026-9b829f76-417a-4852-a897-20a2477d7020.png">
 
-SSh settings : 
+SSh settings (Make changes to the SSH config file) : 
+
+#vi /etc/ssh/sshd_config
 
 Uncomment “PORT 22” and “PERMIT_ROOT_LOGIN=YES”
 
