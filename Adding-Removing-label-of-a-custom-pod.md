@@ -34,3 +34,8 @@
 #kubectl label pod web-server-1 team-
 ```
 
+# Create a pod with the label at the time of the creation of the pod (**very useful command**)
+
+```
+#kubectl run web-server --image=nginx --labels team=dev
+```
