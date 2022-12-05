@@ -13,9 +13,9 @@ This is w.r.t the terminal you are working. If you are opening the same node but
 Error:
 
 
-```
+
 <img width="1030" alt="Screenshot 2022-11-21 at 12 15 53 PM" src="https://user-images.githubusercontent.com/96595431/202983118-a096f890-aa50-4c32-8410-ec7578d7835e.png">
-```
+
 
 
 Solution:
@@ -47,10 +47,12 @@ Follow the below commands :
 3. TLS handshake timeout
 
 
+
 ```
 [root@master /]# kubectl get pods -n kube-system
 Unable to connect to the server: net/http: TLS handshake timeout
 ```
+
 
 Thats because the HTTP/HTTPS ports are not allowed in security policies.
 
@@ -62,6 +64,7 @@ Ans.
 ![image](https://user-images.githubusercontent.com/96595431/205584822-11a7d2fa-7ad1-42f8-90bf-7fef39284446.png)
 
 
+
 ```
 #rm /etc/containerd/config.toml
 #mkdir -p /etc/containerd
@@ -69,6 +72,7 @@ Ans.
 #systemctl restart containerd
 #systemctl enable containerd
 ```
+
 
 ![image](https://user-images.githubusercontent.com/96595431/205584956-f173b7ff-5978-4862-abb8-6444371456fa.png)
 
