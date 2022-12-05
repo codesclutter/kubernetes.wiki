@@ -84,3 +84,23 @@ Ans.
 #setenforce 0
 #sed -i 's/^SELINUX=enforcing$/SELINUX=permissive/' /etc/selinux/config
 ```
+
+3. ERROR FileContent--proc-sys-net-bridge-bridge-nf-call-iptables
+
+
+Networking is not working fine.
+
+![image](https://user-images.githubusercontent.com/96595431/205586731-b987f78b-d967-48b5-85b0-fcddd009e199.png)
+
+
+
+
+
+
+Run the below commands : 
+
+
+```
+#modprobe bridge
+#modprobe br_netfilter
+```
