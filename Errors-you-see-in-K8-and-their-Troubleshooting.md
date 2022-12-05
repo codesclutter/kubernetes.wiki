@@ -42,6 +42,7 @@ Follow the below commands :
 
 3. TLS handshake timeout
 
+
 ```
 [root@master /]# kubectl get pods -n kube-system
 Unable to connect to the server: net/http: TLS handshake timeout
@@ -54,6 +55,9 @@ Q. How to solve this ?
 Ans. 
 1. Notice that the containers are in `creating` state and hence there might be a problem with `containerd` as well.
 
+![image](https://user-images.githubusercontent.com/96595431/205584822-11a7d2fa-7ad1-42f8-90bf-7fef39284446.png)
+
+
 ```
 #rm /etc/containerd/config.toml
 #mkdir -p /etc/containerd
@@ -61,6 +65,10 @@ Ans.
 #systemctl restart containerd
 #systemctl enable containerd
 ```
+
+![image](https://user-images.githubusercontent.com/96595431/205584956-f173b7ff-5978-4862-abb8-6444371456fa.png)
+
+
 
 2. Allow the ports or turn off the enforcement. 
 
