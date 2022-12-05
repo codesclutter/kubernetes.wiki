@@ -40,3 +40,31 @@ Follow the below commands :
 #date
 ```
 
+3. TLS handshake timeout
+
+```
+[root@master /]# kubectl get pods -n kube-system
+Unable to connect to the server: net/http: TLS handshake timeout
+```
+
+Thats because the HTTP/HTTPS ports are not allowed in security policies.
+
+Q. How to solve this ? 
+
+Ans. 
+1. Notice that the containers are in `creating` state and hence there might be a problem with `containerd` as well.
+
+```
+#rm /etc/containerd/config.toml
+#mkdir -p /etc/containerd
+#containerd config default > /etc/containerd/config.toml
+#systemctl restart containerd
+#systemctl enable containerd
+```
+
+2. Allow the ports or turn off the enforcement. 
+
+```
+#setenforce 0
+#sed -i 's/^SELINUX=enforcing$/SELINUX=permissive/' /etc/selinux/config
+```
