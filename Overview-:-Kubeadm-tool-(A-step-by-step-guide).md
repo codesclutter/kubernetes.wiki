@@ -1,6 +1,7 @@
 Kubernetes is an open-source system for automating the deployment, scaling, and management of containerized applications. It provides a platform-agnostic way to deploy and manage containerized applications in a cluster of machines.
 
-## Kubeadm is a tool that can be used to easily set up a Kubernetes cluster on a single machine or across multiple machines. It provides a simple, fast, and reliable way to create a Kubernetes cluster.
+## Kubeadm 
+is a tool that can be used to easily set up a Kubernetes cluster on a single machine or across multiple machines. It provides a simple, fast, and reliable way to create a Kubernetes cluster.
 
 Here is a step-by-step process to install a Kubernetes cluster using the kubeadm tool:
 
