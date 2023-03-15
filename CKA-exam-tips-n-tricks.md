@@ -6,3 +6,7 @@ Here are the tips you can frequently use :
 
 2. Alias
 --> * #alias kdp='kubectl delete pod --force --grace-period=0'
+
+3. Count the number of lines from output :
+
+--> https://github.com/codesclutter/kubernetes/wiki/Calculate-the-line-count-of-output-from-kubectl-command 
